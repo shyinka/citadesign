@@ -401,6 +401,13 @@ h3 {
     display: block;
 }
 
+.text-image video {
+    width: 30%;
+    max-width: 500px;
+    border-radius: 25px;
+    display: block;
+}
+
 @media (max-width: 768px) {
     .text-image {
         width: 80%;
